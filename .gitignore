@@ -1,0 +1,15 @@
+# MkDocs build output
+shoe-docs/site/
+
+# Python / Node
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# Env and IDE
+.env
+.env.local
+.idea/
+.vscode/

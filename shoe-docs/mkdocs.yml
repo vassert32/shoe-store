@@ -1,0 +1,56 @@
+site_name: Документация интернет-магазина обуви
+site_description: Документация проекта веб-приложения для онлайн-продажи обуви
+site_author: Команда Vyalie Pitoni
+
+theme:
+  name: material
+  language: ru
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Главная: index.md
+
+  - Пользователям:
+      - Обзор: user/index.md
+      - Быстрый старт: user/quick-start.md
+      - Регистрация и вход: user/auth.md
+      - Каталог товаров: user/catalog.md
+      - Карточка товара: user/product-card.md
+      - Корзина и заказ: user/cart-order.md
+      - История заказов: user/order-history.md
+      - Панель администратора: user/admin-panel.md
+      - FAQ: user/faq.md
+
+  - Разработчикам:
+      - Обзор: developer/index.md
+      - Сборка и запуск: developer/setup.md
+      - Архитектура: developer/architecture.md
+      - Backend: developer/backend.md
+      - API: developer/api.md
+      - База данных: developer/database.md
+      - Frontend: developer/frontend.md
+      - Качество и тестирование: developer/testing.md
+      - Типичные проблемы: developer/troubleshooting.md
+      - Roadmap и TODO: developer/roadmap.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - admonition
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
